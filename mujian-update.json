@@ -1,6 +1,6 @@
 {
   "project": "mujian",
-  "version": "5.8.3",
-  "script": "%E8%BF%B7%E9%9B%BE%E4%B9%8B%E5%A4%96-v5.8.3.js",
-  "sha256": "f6678199496a189ae4eb5fa0df7e82c4023d3c4de8021dfe16ee22db3476a78a"
+  "version": "5.8.4",
+  "script": "%E8%BF%B7%E9%9B%BE%E4%B9%8B%E5%A4%96-v5.8.4.js",
+  "sha256": "aa410ee321b01af87b2dd25e110bd5034a3b7624df761de8274d5697ae7e975d"
 }
