@@ -1,6 +1,7 @@
 {
   "project": "mujian",
-  "version": "6.3.6",
-  "script": "%E8%BF%B7%E9%9B%BE%E4%B9%8B%E5%A4%96-v6.3.6.js",
-  "sha256": "bcc822576eb4ab057ef48cc7360e16aaf59147f08d7fb80a474316921de1cfc2"
+  "version": "6.3.7",
+  "script": "%E8%BF%B7%E9%9B%BE%E4%B9%8B%E5%A4%96-v6.3.7.js",
+  "sha256": "9f97ed34f6972aba7aae6565528274921be6a89863de83ff290eece205b6bdf3",
+  "notes": "v6.3.7：一键外语随附译文（零额外API）、微博常规更新关注人最多2条、热搜/探索榜多选合并1次API生成与多元真实配比（时事/八卦/官方公告）、主流应用IP属地/账号地点显示"
 }
